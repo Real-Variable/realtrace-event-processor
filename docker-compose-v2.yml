@@ -1,0 +1,11 @@
+version: '3.3'
+services:
+  realtrace_event_processor_uatv2:
+    image: realvariable/realtrace_event_processor_uatv2:${BRANCH_NAME}-${COMMIT_HASH}
+    container_name: realtrace_event_processor_uatv2
+    ports:
+      - 6005:6005
+    restart: always
+    network_mode: "host"
+    environment:
+      PORT: 6005
